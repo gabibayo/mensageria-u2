@@ -1,0 +1,15 @@
+﻿PS> python consumidor.py   # terminal B
+13:41:46 consumidor iniciado, PID 25272
+13:41:50 25272 guia G-R-001 H-Recife
+13:41:50 25272 guia G-R-003 H-Recife
+13:41:51 25272 guia G-R-006 H-Recife
+13:41:51 25272 guia G-R-007 H-Recife
+13:41:51 25272 guia G-R-009 H-Recife
+13:41:51 25272 guia G-R-011 H-Recife
+13:41:51 25272 guia G-R-012 H-Recife
+13:41:51 25272 guia G-R-013 H-Recife
+13:41:51 25272 guia G-R-016 H-Recife
+13:41:51 25272 guia G-R-019 H-Recife
+13:42:06 25272 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '2'}
+13:42:36 25272 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '4'}
+

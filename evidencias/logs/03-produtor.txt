@@ -1,0 +1,3 @@
+﻿PS> python produtor.py
+21 mensagens enviadas
+

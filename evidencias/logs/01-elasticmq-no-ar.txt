@@ -1,0 +1,14 @@
+﻿PS> docker run -d --rm --name elasticmq -p 9324:9324 softwaremill/elasticmq-native
+d22c5ea7563f691b8299652a109c8dfe8ea5200a02aa52edfcc33bcc1b677bbe
+
+PS> docker ps --filter name=elasticmq
+CONTAINER ID   IMAGE                           STATUS         PORTS
+d22c5ea7563f   softwaremill/elasticmq-native   Up 5 seconds   0.0.0.0:9324->9324/tcp, [::]:9324->9324/tcp
+
+PS> docker logs elasticmq
+16:40:39.507 [main] INFO  org.elasticmq.server.Main$ - Starting ElasticMQ server (1.7.1) ...
+16:40:39.531 [elasticmq-pekko.actor.default-dispatcher-7] INFO  o.a.pekko.event.slf4j.Slf4jLogger - Slf4jLogger started
+16:40:39.539 [elasticmq-pekko.actor.default-dispatcher-9] INFO  o.e.rest.sqs.TheSQSRestServerBuilder - Started SQS rest server, bind address 0.0.0.0:9324, visible server address http://localhost:9324
+16:40:39.539 [main] INFO  o.e.rest.sqs.TheSQSRestServerBuilder - Metrics MBean org.elasticmq:name=Queues successfully registered
+16:40:39.539 [main] INFO  org.elasticmq.server.Main$ - === ElasticMQ server (1.7.1) started in 36 ms ===
+

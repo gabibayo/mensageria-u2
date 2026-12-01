@@ -1,0 +1,19 @@
+﻿PS> aws sqs create-queue --queue-name guias --attributes VisibilityTimeout=15 --endpoint-url http://localhost:9324
+{
+    "QueueUrl": "http://localhost:9324/000000000000/guias"
+}
+
+PS> aws sqs get-queue-attributes --queue-url http://localhost:9324/000000000000/guias --attribute-names VisibilityTimeout --endpoint-url http://localhost:9324
+{
+    "Attributes": {
+        "VisibilityTimeout": "15"
+    }
+}
+
+PS> aws sqs list-queues --endpoint-url http://localhost:9324
+{
+    "QueueUrls": [
+        "http://localhost:9324/000000000000/guias"
+    ]
+}
+

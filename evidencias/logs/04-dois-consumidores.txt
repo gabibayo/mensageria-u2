@@ -1,0 +1,6 @@
+﻿PS> aws sqs purge-queue --queue-url http://localhost:9324/000000000000/guias --endpoint-url http://localhost:9324
+ok (fila limpa)
+
+PS> python produtor.py
+21 mensagens enviadas
+
